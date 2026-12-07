@@ -508,7 +508,7 @@
     <a href="#returns" onclick="closeMobileMenu()" style="font-family:'Fraunces', serif; font-size:20px; padding:14px 0; border-bottom:1px solid var(--line); color:var(--ink);">Return &amp; Exchange</a>
     <a href="#terms" onclick="closeMobileMenu()" style="font-family:'Fraunces', serif; font-size:20px; padding:14px 0; border-bottom:1px solid var(--line); color:var(--ink);">Terms &amp; Conditions</a>
     <a href="#contact" onclick="closeMobileMenu()" style="font-family:'Fraunces', serif; font-size:26px; padding:16px 0; border-bottom:1px solid var(--line); color:var(--ink);">Contact</a>
-    <a href="#reviews" onclick="closeMobileMenu()" style="font-family:'Fraunces', serif; font-size:26px; padding:16px 0; border-bottom:1px solid var(--line); color:var(--ink);">Why Chic &amp; Charm</a>
+    <a href="#reviews" onclick="closeMobileMenu()" style="font-family:'Fraunces', serif; font-size:26px; padding:16px 0; border-bottom:1px solid var(--line); color:var(--ink);">Reviews</a>
     <a href="https://instagram.com/thechicncharm" target="_blank" rel="noopener" style="font-family:'Fraunces', serif; font-size:26px; padding:16px 0; border-bottom:1px solid var(--line); color:var(--rani);">Instagram</a>
     <a href="#contact" onclick="closeMobileMenu()" class="btn btn-primary" style="text-decoration:none; text-align:center; margin-top:28px;">Get in Touch</a>
   </nav>
@@ -553,6 +553,81 @@
       <p id="empty-collection-msg" style="display:none; text-align:center; color:rgba(36,20,25,0.55); font-style:italic; margin-bottom:32px;">Nothing here yet — check back soon!</p>
 
       <div class="grid">
+        <article class="piece" data-price="2000" data-category="coord">
+          <div class="piece-art" style="background:none; padding:0; position:relative;">
+            <div style="position:absolute; top:14px; left:14px; z-index:2; background:var(--ivory); color:var(--ink); font-family:'Fraunces', serif; font-weight:600; font-size:15px; padding:6px 14px; border-radius:2px; box-shadow:0 6px 16px rgba(36,20,25,0.18);">₹2000</div>
+            <img id="img-coord-border" src="coord-border-black.jpeg" alt="Chic & Charm Border Stripe Knit Co-ord Set" style="width:100%; height:100%; object-fit:cover; object-position:center top; cursor:zoom-in;" onclick="openLightbox(document.getElementById('img-coord-border').src)">
+          </div>
+          <div class="piece-body">
+            <div class="piece-cat">Co-ord Set</div>
+            <div class="piece-name">Border Stripe Knit Co-ord Set</div>
+            <div style="font-family:'Fraunces', serif; font-size:18px; color:var(--rani); margin:2px 0 8px;">₹2000 <span style="font-family:'Work Sans', sans-serif; font-size:12px; color:rgba(36,20,25,0.55); font-weight:400;">+ shipping</span></div>
+            <div class="piece-desc" id="desc-coord-border">Soft knit top & matching wide-leg pants with contrast border stripes. Black/Cream.</div>
+            <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;">
+              <button onclick="swapColor('img-coord-border','desc-coord-border','coord-border-black.jpeg','Black/Cream','#000')" data-sold="" aria-label="Black/Cream" style="width:26px; height:26px; border-radius:50%; background:linear-gradient(90deg, #1A1A1A 50%, #F2E2D0 50%); border:2px solid var(--ink); cursor:pointer; padding:0;"></button>
+              <button onclick="swapColor('img-coord-border','desc-coord-border','coord-border-sage.jpeg','Sage/Black','#000')" data-sold="" aria-label="Sage/Black" style="width:26px; height:26px; border-radius:50%; background:linear-gradient(90deg, #7FA79F 50%, #1A1A1A 50%); border:2px solid transparent; cursor:pointer; padding:0;"></button>
+              <button onclick="swapColor('img-coord-border','desc-coord-border','coord-border-burgundy.jpeg','Burgundy/Pink','#000')" data-sold="" aria-label="Burgundy/Pink" style="width:26px; height:26px; border-radius:50%; background:linear-gradient(90deg, #6E1636 50%, #E6B7D2 50%); border:2px solid transparent; cursor:pointer; padding:0;"></button>
+            </div>
+            <div style="display:flex; gap:8px; margin-top:16px; flex-wrap:wrap;">
+              <span class="size-chip" data-size="FS">Free Size (fits up to XL)</span>
+            </div>
+            <button onclick="openSizeChart('freesize')" style="background:none; border:none; text-decoration:underline; font-size:13px; color:rgba(36,20,25,0.6); cursor:pointer; padding:0; margin-top:10px; display:block;">Size Chart</button>
+            <button id="wabtn-coord-border" onclick="orderOnWhatsApp('Border Stripe Knit Co-ord Set', 2000, 'img-coord-border')" class="whatsapp-order-btn">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+              Order on WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <article class="piece" data-price="2800" data-category="suit">
+          <div class="piece-art" style="background:none; padding:0; position:relative;">
+            <div style="position:absolute; top:14px; left:14px; z-index:2; background:var(--ivory); color:var(--ink); font-family:'Fraunces', serif; font-weight:600; font-size:15px; padding:6px 14px; border-radius:2px; box-shadow:0 6px 16px rgba(36,20,25,0.18);">₹2800</div>
+            <img id="img-suit-beaded" src="suit-beaded-pink.jpeg" alt="Chic & Charm Beaded Floral Kurta Palazzo Set" style="width:100%; height:100%; object-fit:cover; object-position:center top; cursor:zoom-in;" onclick="openLightbox(document.getElementById('img-suit-beaded').src)">
+          </div>
+          <div class="piece-body">
+            <div class="piece-cat">Suit</div>
+            <div class="piece-name">Beaded Floral Kurta Palazzo Set</div>
+            <div style="font-family:'Fraunces', serif; font-size:18px; color:var(--rani); margin:2px 0 8px;">₹2800 <span style="font-family:'Work Sans', sans-serif; font-size:12px; color:rgba(36,20,25,0.55); font-weight:400;">+ shipping</span></div>
+            <div class="piece-desc" id="desc-suit-beaded">Kurta, palazzo & dupatta set with beaded floral embroidery. Pink.</div>
+            <div style="display:flex; gap:8px; margin-top:16px; flex-wrap:wrap;">
+              <span class="size-chip" data-size="M">M (38)</span>
+              <span class="size-chip" data-size="L">L (40)</span>
+              <span class="size-chip" data-size="XL">XL (42)</span>
+              <span class="size-chip" data-size="2XL">2XL (44)</span>
+            </div>
+            <button onclick="openSizeChart('suit')" style="background:none; border:none; text-decoration:underline; font-size:13px; color:rgba(36,20,25,0.6); cursor:pointer; padding:0; margin-top:10px; display:block;">Size Chart</button>
+            <button id="wabtn-suit-beaded" onclick="orderOnWhatsApp('Beaded Floral Kurta Palazzo Set', 2800, 'img-suit-beaded')" class="whatsapp-order-btn">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+              Order on WhatsApp
+            </button>
+          </div>
+        </article>
+
+        <article class="piece" data-price="2000" data-category="coord">
+          <div class="piece-art" style="background:none; padding:0; position:relative;">
+            <div style="position:absolute; top:14px; left:14px; z-index:2; background:var(--ivory); color:var(--ink); font-family:'Fraunces', serif; font-weight:600; font-size:15px; padding:6px 14px; border-radius:2px; box-shadow:0 6px 16px rgba(36,20,25,0.18);">₹2000</div>
+            <img id="img-coord-cable" src="coord-cable-orange.jpeg" alt="Chic & Charm Cable Knit V-Neck Co-ord Set" style="width:100%; height:100%; object-fit:cover; object-position:center top; cursor:zoom-in;" onclick="openLightbox(document.getElementById('img-coord-cable').src)">
+          </div>
+          <div class="piece-body">
+            <div class="piece-cat">Co-ord Set</div>
+            <div class="piece-name">Cable Knit V-Neck Co-ord Set</div>
+            <div style="font-family:'Fraunces', serif; font-size:18px; color:var(--rani); margin:2px 0 8px;">₹2000 <span style="font-family:'Work Sans', sans-serif; font-size:12px; color:rgba(36,20,25,0.55); font-weight:400;">+ shipping</span></div>
+            <div class="piece-desc" id="desc-coord-cable">Cable knit V-neck sweater & matching wide-leg pants. Orange.</div>
+            <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;">
+              <button onclick="swapColor('img-coord-cable','desc-coord-cable','coord-cable-orange.jpeg','Orange','#000')" data-sold="" aria-label="Orange" style="width:26px; height:26px; border-radius:50%; background:#C8642B; border:2px solid var(--ink); cursor:pointer; padding:0;"></button>
+              <button onclick="swapColor('img-coord-cable','desc-coord-cable','coord-cable-mauve.jpeg','Mauve','#000')" data-sold="" aria-label="Mauve" style="width:26px; height:26px; border-radius:50%; background:#A55168; border:2px solid transparent; cursor:pointer; padding:0;"></button>
+            </div>
+            <div style="display:flex; gap:8px; margin-top:16px; flex-wrap:wrap;">
+              <span class="size-chip" data-size="FS">Free Size (fits up to XL)</span>
+            </div>
+            <button onclick="openSizeChart('freesize')" style="background:none; border:none; text-decoration:underline; font-size:13px; color:rgba(36,20,25,0.6); cursor:pointer; padding:0; margin-top:10px; display:block;">Size Chart</button>
+            <button id="wabtn-coord-cable" onclick="orderOnWhatsApp('Cable Knit V-Neck Co-ord Set', 2000, 'img-coord-cable')" class="whatsapp-order-btn">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+              Order on WhatsApp
+            </button>
+          </div>
+        </article>
+
         <article class="piece" data-price="2000" data-category="coord">
           <div class="piece-art" style="background:none; padding:0; position:relative;">
             <div style="position:absolute; top:14px; left:14px; z-index:2; background:var(--ivory); color:var(--ink); font-family:'Fraunces', serif; font-weight:600; font-size:15px; padding:6px 14px; border-radius:2px; box-shadow:0 6px 16px rgba(36,20,25,0.18);">₹2000</div>
